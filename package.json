@@ -1,0 +1,17 @@
+{
+  "name": "portofolio_ilmy",
+  "version": "1.0.0",
+  "description": "Portfolio ILMY MAHQ MASYARQ",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "keywords": [],
+  "author": "ILMY MAHQ MASYARQ",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  }
+}

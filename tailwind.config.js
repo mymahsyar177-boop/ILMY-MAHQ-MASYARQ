@@ -1,0 +1,10 @@
+module.exports = {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{html,js}'],
+  theme: {
+    extend: {
+      colors: {},
+    },
+  },
+  plugins: [],
+};
